@@ -13,7 +13,7 @@ math: true
 [LLaDA-8B-Instruct-PIG](https://huggingface.co/UT-IFML/LLaDA-8B-Instruct-PIG) &middot;
 [Nemotron-Labs-Diffusion-3B-PIG](https://huggingface.co/UT-IFML/Nemotron-Labs-Diffusion-3B-PIG)
 
-*With Anton Xue, Sanjay Shakkottai and Sujay Sanghavi (UT Austin).*
+*With Anton Xue, Sanjay Shakkottai and Sujay Sanghavi (UT Austin). Accepted at ICLR 2027.*
 
 ![Fast-dLLM and PIG.INT decoding the same HumanEval problem on LLaDA-8B-Instruct]({{ '/images/pig/hero-llada-humaneval2.gif' | relative_url }})
 
@@ -300,10 +300,11 @@ the baseline alike.
 ## Citation
 
 ```bibtex
-@article{fruytier2026pig,
-  title   = {PIG: Parallel Inconsistency Guidance for Accelerating Diffusion Language Models},
-  author  = {Fruytier, Quentin and Xue, Anton and Shakkottai, Sanjay and Sanghavi, Sujay},
-  journal = {arXiv preprint arXiv:2610.17375},
-  year    = {2026}
+@inproceedings{fruytier2026pig,
+  title     = {PIG: Parallel Inconsistency Guidance for Accelerating Diffusion Language Models},
+  author    = {Fruytier, Quentin and Xue, Anton and Shakkottai, Sanjay and Sanghavi, Sujay},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  note      = {arXiv:2610.17375}
 }
 ```
