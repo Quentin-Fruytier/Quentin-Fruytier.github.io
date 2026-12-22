@@ -10,6 +10,22 @@ layout: default
   <p class="post-back"><a href="{{ '/blog/' | relative_url }}">&larr; Back to all posts</a></p>
 </div>
 {% if page.math %}
+<script type="text/x-mathjax-config">
+  // Shrink displayed formulas that are wider than the page (phones), down to 55%.
+  MathJax.Hub.Register.StartupHook("End", function () {
+    function fit() {
+      document.querySelectorAll(".MJXc-display").forEach(function (el) {
+        if (!el.dataset.px) el.dataset.px = parseFloat(getComputedStyle(el).fontSize);
+        for (var s = 1; ; s -= 0.03) {
+          el.style.fontSize = s * el.dataset.px + "px";
+          if (el.scrollWidth <= el.clientWidth || s < 0.58) break;
+        }
+      });
+    }
+    fit();
+    window.addEventListener("resize", fit);
+  });
+</script>
 <script type="text/javascript" async
   src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
 {% endif %}

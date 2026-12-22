@@ -73,9 +73,10 @@ not dependence; it is the error that parallelism actually introduces, measured
 against the sequential trajectory of the same model.
 
 $$
-\textbf{sequential:}\;\; \mathbf{x}_t \xrightarrow{x^*_{s_1}} \mathbf{x}_{t+1} \xrightarrow{x^*_{s_2}} \cdots \xrightarrow{x^*_{s_k}} \mathbf{x}_{t+k}
-\qquad
-\textbf{parallel:}\;\; \mathbf{x}_t \Rightarrow \{\hat{x}_{s_1},\dots,\hat{x}_{s_k}\}
+\begin{aligned}
+\textbf{sequential:}\;\; & \mathbf{x}_t \xrightarrow{x^*_{s_1}} \mathbf{x}_{t+1} \xrightarrow{x^*_{s_2}} \cdots \xrightarrow{x^*_{s_k}} \mathbf{x}_{t+k} \\[4pt]
+\textbf{parallel:}\;\; & \mathbf{x}_t \Rightarrow \{\hat{x}_{s_1},\dots,\hat{x}_{s_k}\}
+\end{aligned}
 $$
 
 ![Overview of PIG: the estimator, the greedy walk, and one round of parallel decoding against the sequential target]({{ '/images/pig/pig_overview.png' | relative_url }})

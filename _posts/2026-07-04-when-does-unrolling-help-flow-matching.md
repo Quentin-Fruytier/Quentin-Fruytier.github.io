@@ -101,7 +101,7 @@ directly, or output a **clean-data estimate $$\hat x_0$$** (with the velocity
 implicit via $$\hat v=(\hat x_0-x_t)/t$$). Under unrolling, their transition
 Jacobians differ decisively:
 
-$$\mathbf{T}^{\text{field}} = \mathbf{I}+dt\,\mathbf{J}_{\hat v} \qquad\qquad \mathbf{T}^{\hat x_0} = \Big(1-\tfrac{dt}{t}\Big)\mathbf{I}+\tfrac{dt}{t}\,\mathbf{J}_{\hat x_0}$$
+$$\mathbf{T}^{\text{field}} = \mathbf{I}+dt\,\mathbf{J}_{\hat v} \qquad \mathbf{T}^{\hat x_0} = \Big(1-\tfrac{dt}{t}\Big)\mathbf{I}+\tfrac{dt}{t}\,\mathbf{J}_{\hat x_0}$$
 
 The field Jacobian is a near-identity ($$dt\ll 1$$) — numerically inert but
 **stable**. The $$\hat x_0$$ loss and Jacobian both carry a **$$1/t$$ factor**

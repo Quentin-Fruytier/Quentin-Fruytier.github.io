@@ -78,25 +78,25 @@ body,
 td,
 th,
 tr,
-p,
-a {
+p {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px
+  font-size: 16px;
 }
 
+a,
 strong {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
+  font-family: inherit;
+  font-size: inherit;
 }
 
 heading {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 22px;
+  font-size: 25px;
 }
 
 papertitle {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
+  font-size: 17px;
   font-weight: 700
 }
 
@@ -206,7 +206,7 @@ span.highlight {
 
 .post-card-media {
   flex: 0 0 300px;
-  background: #f6f8fa;
+  background: #fff;
   border-right: 1px solid #eee;
   display: flex;
   align-items: center;
@@ -217,7 +217,9 @@ span.highlight {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  box-sizing: border-box;
+  padding: 10px;
+  object-fit: contain;
   min-height: 190px;
 }
 
@@ -244,12 +246,12 @@ span.highlight {
 }
 
 .post-card-meta {
-  color: #888;
-  font-size: 13px;
+  color: #767676;
+  font-size: 14px;
 }
 
 .post-card-title {
-  font-size: 17px;
+  font-size: 19px;
   font-weight: 700;
   color: #1772d0;
   line-height: 1.3;
@@ -261,6 +263,7 @@ span.highlight {
 
 .post-card-summary {
   margin: 0;
+  font-size: 15px;
   color: #444;
 }
 
@@ -269,7 +272,7 @@ span.highlight {
   padding-top: 6px;
   color: #1772d0;
   font-weight: 700;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 /* Legacy plain list (kept for any page that still uses it) */
@@ -308,7 +311,7 @@ span.highlight {
 
 .content-wrap.post code {
   font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
-  font-size: 13px;
+  font-size: 14px;
 }
 
 /* Paper tables inside posts */
@@ -364,8 +367,8 @@ span.highlight {
 }
 
 .project-tags {
-  color: #888;
-  font-size: 13px;
+  color: #767676;
+  font-size: 14px;
 }
 
 /* Marked slots for screenshots to be added later */
@@ -414,7 +417,7 @@ figure.figure img {
 figure.figure figcaption {
   margin-top: 8px;
   color: #666;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.5;
 }
 
@@ -480,11 +483,11 @@ subheading {
 
 /* Small grey attribution line under an entry (internship, affiliation) */
 .note {
-  color: #777;
-  font-size: 13px;
+  color: #767676;
+  font-size: 14px;
 }
 
-/* ---- Updates list: five visible, the rest behind "Show all" ---- */
+/* ---- Updates list: three visible, the rest behind "Show all" ---- */
 ul.updates {
   padding-left: 20px;
   margin: 0;
@@ -509,6 +512,26 @@ button.linkbtn {
 
 button.linkbtn:hover {
   color: #f09228;
+}
+
+/* Quiet label on the newest paper */
+.tag-new {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 1px 8px;
+  border-radius: 10px;
+  background: #e8f1fb;
+  color: #1772d0;
+  font-size: 12px;
+  font-weight: 700;
+  vertical-align: 2px;
+}
+
+/* _layouts/post.html shrinks wide formulas to fit; any that still don't fit scroll sideways */
+.MJXc-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
 }
 
 /* ---- Phones: stack the two-column tables ---- */
@@ -553,7 +576,7 @@ button.linkbtn:hover {
 
   .post-card-media img {
     min-height: 0;
-    max-height: 220px;
+    max-height: 240px;
   }
 }
 
@@ -570,6 +593,15 @@ button.linkbtn:hover {
   border-radius: 6px;
   overflow: hidden;
   background: #000;
+}
+
+.slides-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  margin-bottom: 12px;
+  border-radius: 6px;
 }
 
 .video-embed iframe {
