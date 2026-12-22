@@ -1,7 +1,7 @@
 ---
 title: "PIG: Which Tokens Can a Diffusion Language Model Commit Together?"
 date: 2026-10-16
-summary: "Parallel decoding is fast until tokens that cannot see each other disagree. PIG predicts, from the forward pass the model already makes, which tokens would come out differently if decoded one at a time, and commits only the ones that would not. A 2M-parameter adapter, under 0.1% of a forward pass, trained once per model: same outputs, fewer passes."
+summary: "Parallel decoding is fast until tokens that cannot see each other disagree. PIG predicts, from the forward pass the model already makes, which tokens would come out differently if decoded one at a time, and commits as many tokens as a small disagreement budget allows. A 2M-parameter adapter, under 0.1% of a forward pass, trained once per model: fewer passes at matched accuracy."
 repo: https://github.com/Quentin-Fruytier/PIG-DLM-release
 image: /images/pig/hero-card.gif
 tags: [Diffusion LMs]
@@ -28,9 +28,9 @@ pass@1 (Wilson 95% intervals of about seven points).*
 
 **At a glance**
 
-- **Same model, same outputs, fewer forward passes.** PIG changes only which
-  masked positions get committed together. The backbone is frozen and the
-  tokens it produces are the ones it would have produced anyway.
+- **Same model, fewer forward passes, matched accuracy.** PIG changes only
+  which masked positions get committed together. The backbone is frozen, and a
+  budget limits the predicted disagreement with decoding one token at a time.
 - **Almost free at inference.** The adapter has about 2M parameters and costs
   under 0.1% of the arithmetic of one forward pass; the whole selection step
   adds about 13 ms per round on a shared H100, an upper bound.

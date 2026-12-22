@@ -12,13 +12,13 @@ title: Home
                 <name>Quentin Fruytier</name>
               </p>
                 <p>
-                    I am a PhD Candidate in Electrical and Computer Engineering (ECE) at the <a href="https://www.utexas.edu/">University of Texas at Austin</a>, where I am advised by <a href="https://sites.utexas.edu/mokhtari/">Prof. Aryan Mokhtari</a> and <a href="https://sites.utexas.edu/sanghavi/">Prof. Sujay Sanghavi</a>. My research focuses on <strong>Machine Learning</strong> and <strong>AI</strong>, specifically at the intersection of <strong>optimization theory</strong>, <strong>representation learning</strong>, and <strong>latent variable models</strong>.
+                    I am a PhD Candidate in Electrical and Computer Engineering (ECE) at the <a href="https://www.utexas.edu/">University of Texas at Austin</a>, advised by <a href="https://sites.utexas.edu/mokhtari/">Prof. Aryan Mokhtari</a> and <a href="https://sites.utexas.edu/sanghavi/">Prof. Sujay Sanghavi</a>. I work on <strong>efficient and interpretable AI</strong>: making large models faster to run, and making what they learn easier to understand and control. My background mixes <strong>theory and practice</strong>, from optimization theory and latent variable models to building and releasing methods for open language models.
                 </p>
                 <p>
-                    My work aims to build more efficient and robust large-scale models. Most recently, <a href="https://arxiv.org/abs/2610.17375">PIG: Parallel Inconsistency Guidance</a> (with Anton Xue, Sanjay Shakkottai and Sujay Sanghavi), accepted at <strong>ICLR 2027</strong>, trains a <strong>~2M-parameter adapter</strong> that predicts when parallel decoding of a diffusion language model would diverge from sequential decoding, and uses it to <strong>decode faster at matched accuracy</strong> on LLaDA-8B-Instruct and Nemotron-Labs-Diffusion-3B (<a href="https://github.com/Quentin-Fruytier/PIG-DLM-release">code</a>, <a href="https://huggingface.co/UT-IFML/LLaDA-8B-Instruct-PIG">models</a>). Earlier, <a href="https://proceedings.mlr.press/v267/fruytier25a.html">Learning Mixtures of Experts with EM</a> (ICML 2025) shows that <strong>EM can outperform Adam</strong> for training Mixture of Experts models, and my InterDigital internship on shaping the aggregate posterior of latent-variable models led to a <strong>patent</strong> and to <a href="https://arxiv.org/abs/2510.11953">Sculpting the Latent Space</a>, accepted at <strong>SDM 2026</strong>.
+                    On efficiency, <a href="https://arxiv.org/abs/2610.17375">PIG</a> (<strong>ICLR 2027</strong>) trains a ~2M-parameter adapter that lets diffusion language models decode faster at matched accuracy (<a href="https://github.com/Quentin-Fruytier/PIG-DLM-release">code</a>, <a href="https://huggingface.co/UT-IFML/LLaDA-8B-Instruct-PIG">models</a>). On interpretability, <a href="https://arxiv.org/abs/2510.11953">Sculpting the Latent Space</a> (<strong>SDM 2026</strong>), from my internship at InterDigital AI Lab, shapes a model's latent space so that its features are independent of one another (patent pending). On theory, <a href="https://proceedings.mlr.press/v267/fruytier25a.html">Learning Mixtures of Experts with EM</a> (<strong>ICML 2025</strong>) proves convergence guarantees for EM and shows that it can outperform gradient descent.
                 </p>
                 <p>
-                    I earned an MSc in Mathematics & Statistics from McGill university where I was advised by <a href="https://www.mcgill.ca/mathstat/tim-hoheisel">Prof. Tim Hoheisel</a> and <a href="https://www.mcgill.ca/mathstat/abbas-khalili">Prof. Abbas Khalili</a> and a BSc in Joint Honours Mathematics & Computer Science, also from McGill University. This strong theoretical foundation, combined with hands-on experience from software engineering and data science internships, allows me to bridge the gap between AI theory and real-world application.
+                    Before that, I earned an MSc in Mathematics & Statistics, advised by <a href="https://www.mcgill.ca/mathstat/tim-hoheisel">Prof. Tim Hoheisel</a> and <a href="https://www.mcgill.ca/mathstat/abbas-khalili">Prof. Abbas Khalili</a>, and a BSc in Joint Honours Mathematics & Computer Science, both at McGill University.
                 </p>
               
               <p style="text-align:center">
@@ -57,7 +57,7 @@ title: Home
               <li class="update-old"><b>Sept 2025: </b> Patent Filing: Filed a new patent "Methods For Latent Distribution Shaping Based Quantization, Interoperability, and Performance Monitoring" (Application No. 19/337202). </li>
               <li class="update-old"><b>Aug 2025: </b> Internship Extension: Accepted offer at InterDigital AI Lab to extend internship until December 2025!</li>
               <li class="update-old"><b>May 2025: </b> Internship: Beginning summer internship <strong> AI/ML Researcher for Wireless</strong> at InterDigital AI Lab in Los Altos, California!</li>
-              <li class="update-old"><b>May 2025: </b> Publication: Excited to Announce that <a href="https://icml.cc/virtual/2025/poster/43609">Learning Mixtures of Experts with EM: A Mirror Descent Perspective</a> was accepted at ICML 2025.</li>
+              <li class="update-old"><b>May 2025: </b> Paper accepted: <a href="https://icml.cc/virtual/2025/poster/43609">Learning Mixtures of Experts with EM: A Mirror Descent Perspective</a> was accepted at ICML 2025.</li>
               <li class="update-old"><b>Oct 2024: </b> New preprint: <a href="https://arxiv.org/abs/2411.06056">Learning Mixtures of Experts with EM: A Mirror Descent Perspective</a> first appeared on arXiv.</li>
             </ul>
             <p><button type="button" class="linkbtn" id="updates-toggle" onclick="toggleUpdates()">Show all 12 updates &darr;</button></p>
@@ -273,7 +273,7 @@ title: Home
               <br>
               <span class="note">From the same internship work as the SDM 2026 paper.</span>
               <p></p>
-              <p>The present application patent protects a newly invented framework for deliberate sculpting of the latent space with MMD that achieves learning desired aggregate posterior distributions for the latent space. Targetted applications include Model Interoperability, Quantization, and Performance Monitoring.</p>
+              <p>This pending application covers a framework that uses MMD to shape a model's latent space toward a chosen aggregate posterior distribution. Target applications include model interoperability, quantization, and performance monitoring.</p>
             </td>
           </tr>
         </tbody></table>
